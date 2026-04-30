@@ -1,4 +1,12 @@
 import TrustBar from "./components/TrustBar";
+import Gallery from "./components/Gallery";
+import Services from "./components/Services";
+import Calculator from "./components/Calculator";
+import About from "./components/About";
+import Reviews from "./components/Reviews";
+import FAQ from "./components/FAQ";
+import ContactForm from "./components/ContactForm";
+import Footer from "./components/Footer";
 
 export default function Home() {
   return (
@@ -50,6 +58,14 @@ export default function Home() {
       </div>
     </section>
     <TrustBar />
+    <Gallery />
+    <Services />
+    <Calculator />
+    <About />
+    <Reviews />
+    <FAQ />
+    <ContactForm />
+    <Footer />
     </>
   );
 }
